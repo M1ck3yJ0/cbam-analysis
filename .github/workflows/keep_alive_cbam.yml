@@ -12,20 +12,20 @@ jobs:
     steps:
       # Check out the repository so the workflow can access the keepalive script.
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Install a pinned Python version for a predictable, reproducible runtime.
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
-      # Install Playwright, then download Chromium along with the system libraries it
-      # needs. The --with-deps flag handles those OS-level dependencies automatically.
+      # Install Playwright and Chromium. No --with-deps: the runner image already has
+      # the system libraries, and skipping apt avoids failures from package servers.
       - name: Install Playwright and Chromium
         run: |
           pip install playwright
-          playwright install chromium --with-deps
+          playwright install chromium
 
       # Run the keep-alive script, which visits the app in a real headless browser.
       - name: Visit the Streamlit app
