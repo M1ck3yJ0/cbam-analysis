@@ -1545,7 +1545,7 @@ _ctas = [
      "Scrap-based electric arc furnace cuts steel's CBAM bill by ~50% vs BOF default."),
     ('3', 'Push for clean energy.',
      'Grid intensity is the last multiplier. '
-     'Norway-level clean power cuts the EAF bill by a further ~20% where CBAM counts electricity.'),
+     'Clean power cuts the EAF bill by a further ~20% where CBAM counts electricity.'),
 ]
 
 _cta_cols = ''.join(
