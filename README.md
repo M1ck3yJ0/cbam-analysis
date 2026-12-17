@@ -44,7 +44,7 @@ One call went the other way. Burundi and the Central African Republic report 0.0
 
 ## What I'm sure of, and what would change it
 
-I am confident about the verification gap and its direction, everywhere. It is the load-bearing finding and it holds. What I am much less sure of is anything past "should suppliers switch production route or energy source," which I did not model. If it turns out there just is not enough green input to go around, i.e. not enough scrap steel, not enough green generation capacity, etc., then the case for pushing suppliers toward alternate routes gets weaker. On the numbers I did produce, the country rankings would move with newer grid data and with the real 2026 certificate price, so those are the two inputs I would refresh before treating any single country's position as fixed.
+I'm confident about the verification gap and its direction, everywhere. It is the load-bearing finding and it holds. What I'm much less sure of is anything past "should suppliers switch production route or energy source," which I did not model. If it turns out there just is not enough green input to go around, i.e. not enough scrap steel, not enough green generation capacity, etc., then the case for pushing suppliers toward alternate routes gets weaker. On the numbers I did produce, the country rankings would move with newer grid data and with the real 2026 certificate price, so those are the two inputs I would refresh before treating any single country's position as fixed.
 
 ## The recommendation
 
