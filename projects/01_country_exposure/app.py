@@ -1381,7 +1381,6 @@ with col_eaf:
         )
 
         st.plotly_chart(fig_eaf, use_container_width=True, key='eaf_chart')
-        st.caption("EAF Verified and EAF Cleanest include electricity, which CBAM doesn't charge steel for today.")
 
 
 # ── Grid generation mix chart ────────────────────────────────────────────────
