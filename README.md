@@ -4,7 +4,7 @@
 
 ## Bottom line
 
-For a European importer of CBAM goods like steel and aluminum, the biggest single lever on the carbon bill is not switching supplier countries, and it is not re-engineering how the metal is made. It is getting the suppliers you already use to report verified actual emissions instead of defaulting to CBAM's default values. That gap holds across every one of the 119 economies in the analysis, and it survives a wide range of certificate prices.
+For a European importer of CBAM goods like steel and aluminum, the biggest single lever on the carbon bill is not switching supplier countries. It's getting the suppliers you already use to report verified actual emissions instead of defaulting to CBAM's default values. That gap holds across every one of the 119 economies in the analysis, and it survives a wide range of certificate prices.
 
 ## The decision
 
@@ -26,7 +26,7 @@ Three metrics carried the analysis:
 - **Share of a country's EU exports that fall under CBAM, and the total bill in euros.** Sizes a country's exposure, which is the number a government would respond to, when it comes to decarbonizing their grid or subsidizing production route changes.
 - **Grid carbon intensity, by country.** Shows how much of the bill is indirect, electricity-driven emissions (Scope 2) before production route comes into it at all.
 
-Then there is the one I built and threw away. I worked out how much CBAM cost shifts when steel is made by a higher-emission versus a lower-emission route, using CBAM's route-specific default values. It was the most calculation-heavy piece in the project. It also did not move the needle on the total bill. The reason is that the indirect emissions from grid electricity swamp the direct process emissions that route choice actually changes, which is exactly why grid intensity earns a metric and route mix does not. So I dropped it, despite the depth of calculation behind it, because a metric that does not change the decision is just noise on the page. If someone told me that route mix is obviously where the emissions are, this is the check that I would put in front of them.
+Then there's the one I built and threw away. I worked out how much CBAM cost shifts when steel is made by a higher-emission versus a lower-emission route, using CBAM's route-specific default values. It was the most calculation-heavy piece in the project, and it did not move the total bill. The reason is in the data: the EU lists at most one production route per country and steel product, so within a country there is no second route to compare against. So I dropped it, despite the depth of calculation behind it. That does not mean route is unimportant. On average, the default values for scrap-based carbon steel are about half those for blast furnace steel, and the dashboard shows that comparison instead.
 
 ## Is the gap real?
 
