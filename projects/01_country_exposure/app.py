@@ -1246,6 +1246,7 @@ with col_eaf:
         '<br>Verified bars: Worldsteel Scrap-EAF direct (0.69 tCO\u2082/t) + indirect'
         ' (450 kWh/t \u00d7 grid intensity). No markup on verified submissions.'
         '<br><br>Clean grid benchmark: Norway 29.66 gCO\u2082/kWh (Ember 2024).'
+        '<br><br>Verified bars include electricity, which CBAM does not charge steel for today.'
     )
     # Title and dropdown share one row: title left, dropdown right.
     # Using a wide title col and narrow dropdown col keeps the dropdown
